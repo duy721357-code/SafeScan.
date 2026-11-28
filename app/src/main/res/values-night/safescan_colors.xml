@@ -1,0 +1,13 @@
+<resources>
+    <color name="ss_bg">#101E2D</color>
+    <color name="ss_surface">#1C3043</color>
+    <color name="ss_text">#F4F8FC</color>
+    <color name="ss_muted">#B4C4D4</color>
+    <color name="ss_primary">#62D6A7</color>
+    <color name="ss_on_primary">#092C20</color>
+    <color name="ss_outline">#476075</color>
+    <color name="ss_soft">#203D40</color>
+    <color name="ss_icon">#63D9AB</color>
+    <color name="ss_danger">#FFB5B8</color>
+    <color name="ss_nav_inactive">#A4B6CA</color>
+</resources>

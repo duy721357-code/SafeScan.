@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- SafeScan Emerald Teal Palette (Dark Mode — đồng bộ values-night/safescan_colors.xml) -->
+    <color name="report_primary">#62D6A7</color>
+    <color name="report_on_primary">#092C20</color>
+    <color name="report_primary_container">#203D40</color>
+    <color name="report_on_primary_container">#D7F5E9</color>
+    <color name="report_accent">#63D9AB</color>
+    <color name="report_on_accent">#092C20</color>
+
+    <color name="report_background">#101E2D</color>
+    <color name="report_surface">#1C3043</color>
+    <color name="report_surface_subtle">#203D40</color>
+    <color name="report_on_surface">#F4F8FC</color>
+    <color name="report_on_surface_secondary">#B4C4D4</color>
+    <color name="report_on_surface_muted">#A4B6CA</color>
+    <color name="report_stroke">#476075</color>
+    <color name="report_divider">#476075</color>
+    <color name="report_mono_bg">#162636</color>
+
+    <!-- Semantic Risk Levels (Dark Mode) -->
+    <color name="report_danger_text">#FFB5B8</color>
+    <color name="report_danger_bg">#3B1B20</color>
+    <color name="report_danger_border">#8A3A42</color>
+    <color name="report_danger_highlight_bg">#59252C</color>
+
+    <color name="report_warning_text">#FCD34D</color>
+    <color name="report_warning_bg">#36260E</color>
+    <color name="report_warning_border">#78350F</color>
+
+    <color name="report_safe_text">#62D6A7</color>
+    <color name="report_safe_bg">#183834</color>
+    <color name="report_safe_border">#2B6E5C</color>
+
+    <color name="report_info_text">#63D9AB</color>
+    <color name="report_info_bg">#203D40</color>
+    <color name="report_info_border">#366B68</color>
+
+    <color name="report_neutral_text">#B4C4D4</color>
+    <color name="report_neutral_bg">#24384C</color>
+    <color name="report_neutral_border">#476075</color>
+</resources>

@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/report_education_host_root"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/report_background"
+    android:orientation="vertical">
+
+    <com.google.android.material.appbar.MaterialToolbar
+        android:id="@+id/report_education_host_toolbar"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:background="@color/report_surface"
+        app:navigationIcon="@drawable/report_ic_back"
+        app:navigationIconTint="@color/report_on_surface"
+        app:title="@string/report_guide_title"
+        app:titleTextColor="@color/report_on_surface" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="1dp"
+        android:background="@color/report_divider" />
+
+    <androidx.fragment.app.FragmentContainerView
+        android:id="@+id/report_education_host_container"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1" />
+</LinearLayout>

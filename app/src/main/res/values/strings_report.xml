@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="report_screen_title">Kết quả kiểm tra</string>
+    <string name="report_evidence_detail_title">Chi tiết phân tích</string>
+    <string name="report_compare_title">So sánh hai đường dẫn</string>
+    <string name="report_guide_title">Cẩm nang nhận biết giả mạo</string>
+
+    <string name="report_section_domain_inspector">Kiểm tra tên miền chính</string>
+    <string name="report_label_real_domain">Tên miền chính</string>
+    <string name="report_label_full_hostname">Địa chỉ máy chủ đầy đủ</string>
+    <string name="report_label_original_url">Đường dẫn hiển thị (đã ẩn thông tin nhạy cảm)</string>
+
+    <string name="report_section_online_check">Kiểm tra trực tuyến</string>
+    <string name="report_detail_metadata_title">Thông tin báo cáo</string>
+    <string name="report_detail_online_rdap_title">Kết quả kiểm tra trực tuyến</string>
+
+    <string name="report_section_evidence_fmt">Dấu hiệu phát hiện (%d)</string>
+    <string name="report_evidence_empty">Chưa phát hiện dấu hiệu đáng ngờ nào trên tên miền này.</string>
+    <string name="report_section_recommendations">Khuyến nghị an toàn</string>
+
+    <string name="report_btn_view_details">Xem chi tiết →</string>
+    <string name="report_btn_save">Đồng bộ kết quả</string>
+    <string name="report_btn_saved">Đang chờ đồng bộ</string>
+    <string name="report_btn_synced">Đã đồng bộ</string>
+    <string name="report_btn_share">Chia sẻ báo cáo</string>
+    <string name="report_btn_compare">So sánh URL</string>
+    <string name="report_btn_guide">Kiến thức phòng tránh</string>
+    <string name="report_btn_open_guide_item">Tìm hiểu dấu hiệu này</string>
+    <string name="report_btn_guide_detected">Tìm hiểu dấu hiệu</string>
+
+    <string name="report_share_dialog_title">Chia sẻ báo cáo</string>
+    <string name="report_share_via_apps">Chia sẻ qua ứng dụng khác (Zalo, Messenger…)</string>
+    <string name="report_share_copy_text">Sao chép nội dung báo cáo</string>
+    <string name="report_copied_toast">Đã sao chép nội dung báo cáo.</string>
+    <string name="report_share_chooser_title">Chia sẻ báo cáo SafeScan</string>
+
+    <string name="report_compare_url1_hint">Đường dẫn thứ nhất (ví dụ: trang chính thức)</string>
+    <string name="report_compare_url2_hint">Đường dẫn thứ hai (ví dụ: đường dẫn cần kiểm tra)</string>
+    <string name="report_compare_btn_run">So sánh 2 đường dẫn</string>
+    <string name="report_compare_samples_label">Ví dụ so sánh nhanh:</string>
+    <string name="report_compare_sample_homograph">Ký tự giống nhau (а Cyrillic)</string>
+    <string name="report_compare_sample_lookalike">Tráo số 0/o (m0mo)</string>
+    <string name="report_compare_sample_at">Giả mạo bằng @</string>
+    <string name="report_compare_sample_subdomain">Giấu trong tên miền phụ</string>
+    <string name="report_compare_section_structure">Đối chiếu cấu trúc từng phần</string>
+    <string name="report_compare_section_char_diff">Soi từng ký tự khác biệt</string>
+    <string name="report_compare_section_key_diffs">Điểm khác biệt chính</string>
+
+    <string name="report_guide_intro">Hiểu đúng cách kẻ gian ngụy trang đường dẫn giúp bạn tự nhận diện liên kết giả mạo ngay cả khi ngoại tuyến.</string>
+    <string name="report_guide_real_label">Đường dẫn thật:</string>
+    <string name="report_guide_fake_label">Đường dẫn giả:</string>
+    <string name="report_guide_spot_title">Dấu hiệu nhận biết</string>
+    <string name="report_guide_protect_title">Cách phòng tránh</string>
+
+    <string name="report_status_auto_saving">Đang lưu kết quả vào lịch sử…</string>
+    <string name="report_status_auto_saved">Đã lưu vào lịch sử trên thiết bị</string>
+    <string name="report_status_auto_error">Đã kiểm tra nhưng chưa lưu được vào lịch sử.</string>
+    <string name="report_status_sync_pending">Đang chờ đồng bộ vào tài khoản</string>
+    <string name="report_status_synced">Đã đồng bộ vào tài khoản</string>
+    <string name="report_status_from_history">Đã lưu trong lịch sử trên thiết bị</string>
+
+    <string name="report_toast_not_found">Không tìm thấy thông tin báo cáo.</string>
+    <string name="report_toast_sync_requested">Đã gửi yêu cầu đồng bộ kết quả.</string>
+    <string name="report_toast_sync_unavailable">Chưa thể đồng bộ lúc này. Hãy đăng nhập và bật đồng bộ trong mục Tài khoản.</string>
+    <string name="report_status_sync_error">Chưa thể đồng bộ. Bạn có thể thử lại.</string>
+    <string name="report_btn_retry">Thử đồng bộ lại</string>
+</resources>

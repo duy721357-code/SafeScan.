@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ss_offline_title">Kết quả kiểm tra</string>
+    <string name="ss_offline_invalid">Đường dẫn không hợp lệ. Hãy kiểm tra lại hoặc thử đường dẫn khác.</string>
+    <string name="ss_offline_engine_error">Không thể kiểm tra đường dẫn. Vui lòng thử lại.</string>
+    <string name="ss_offline_suspicious">Đường dẫn đáng ngờ</string>
+    <string name="ss_offline_no_indicator">Chưa phát hiện dấu hiệu đáng ngờ</string>
+    <string name="ss_offline_host">Địa chỉ máy chủ: %1$s</string>
+    <string name="ss_offline_ascii">Địa chỉ dạng mã hóa: %1$s</string>
+    <string name="ss_offline_domain">Tên miền chính: %1$s</string>
+    <string name="ss_offline_not_applicable">Chưa xác định</string>
+    <string name="ss_offline_compare">Địa chỉ đối chiếu: %1$s</string>
+    <string name="ss_offline_limitation">Chưa kiểm tra trực tuyến. Kết quả này không bảo đảm đường dẫn an toàn.</string>
+</resources>

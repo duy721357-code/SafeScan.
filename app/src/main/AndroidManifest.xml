@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <uses-permission android:name="android.permission.CAMERA" />
+    <uses-permission android:name="android.permission.INTERNET" />
+    <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
+
+    <uses-feature
+        android:name="android.hardware.camera"
+        android:required="false" />
+
+    <application
+        android:allowBackup="true"
+        android:dataExtractionRules="@xml/data_extraction_rules"
+        android:fullBackupContent="@xml/backup_rules"
+        android:icon="@drawable/ic_safescan"
+        android:label="@string/app_name"
+        android:roundIcon="@drawable/ic_safescan"
+        android:supportsRtl="true"
+        android:theme="@style/Theme.SafeScan">
+        <activity
+            android:name=".ui.account.LoginActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.scanner.CameraScanActivity"
+            android:exported="false" />
+
+        <activity
+            android:name=".ui.report.ResultActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SafeScan.Report" />
+
+        <activity
+            android:name=".ui.report.ReportDetailActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SafeScan.Report" />
+
+        <activity
+            android:name=".ui.report.CompareUrlsActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SafeScan.Report"
+            android:windowSoftInputMode="adjustResize" />
+
+        <activity
+            android:name=".ui.education.EducationHostActivity"
+            android:exported="false"
+            android:theme="@style/Theme.SafeScan.Report" />
+
+        <activity
+            android:name=".ui.main.MainActivity"
+            android:exported="true"
+            android:launchMode="singleTop">
+
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+
+            <intent-filter>
+                <action android:name="android.intent.action.SEND" />
+                <category android:name="android.intent.category.DEFAULT" />
+                <data android:mimeType="text/plain" />
+            </intent-filter>
+
+        </activity>
+
+    </application>
+
+</manifest>

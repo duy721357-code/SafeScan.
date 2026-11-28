@@ -1,0 +1,7 @@
+<resources>
+    <color name="ss_button_disabled_bg">#DFE8EF</color>
+    <color name="ss_button_disabled_text">#4D6276</color>
+    <color name="ss_control_ripple">#24126A55</color>
+    <color name="ss_control_track">#B9C9D5</color>
+    <color name="ss_control_track_checked">#A7D6C8</color>
+</resources>

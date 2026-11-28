@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:id="@+id/safescan_root" android:layout_width="match_parent" android:layout_height="match_parent" android:orientation="vertical" android:background="@color/ss_bg">
+    <androidx.appcompat.widget.Toolbar android:id="@+id/safescan_toolbar" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="64dp" android:background="@color/ss_surface" app:title="@string/ss_title" app:subtitle="@string/ss_subtitle" app:titleTextColor="@color/ss_text" app:subtitleTextColor="@color/ss_muted" app:logo="@drawable/safescan_ic_shield"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/ss_outline"/>
+    <FrameLayout android:id="@+id/fragment_container" android:layout_width="match_parent" android:layout_height="0dp" android:layout_weight="1"/>
+    <View android:layout_width="match_parent" android:layout_height="1dp" android:background="@color/ss_outline"/>
+    <com.google.android.material.bottomnavigation.BottomNavigationView android:id="@+id/bottom_navigation" android:layout_width="match_parent" android:layout_height="wrap_content" android:background="@color/ss_surface" android:elevation="0dp" app:menu="@menu/bottom_nav" app:labelVisibilityMode="labeled" app:itemIconTint="@color/safescan_nav_color" app:itemTextColor="@color/safescan_nav_color"/>
+</LinearLayout>

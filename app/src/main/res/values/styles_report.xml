@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.SafeScan.Report" parent="Theme.Material3.DayNight.NoActionBar">
+        <item name="colorPrimary">@color/report_primary</item>
+        <item name="colorOnPrimary">@color/report_on_primary</item>
+        <item name="colorPrimaryContainer">@color/report_primary_container</item>
+        <item name="colorOnPrimaryContainer">@color/report_on_primary_container</item>
+        <item name="colorSecondary">@color/report_accent</item>
+        <item name="colorOnSecondary">@color/report_on_accent</item>
+        <item name="android:colorBackground">@color/report_background</item>
+        <item name="colorSurface">@color/report_surface</item>
+        <item name="colorOnSurface">@color/report_on_surface</item>
+        <item name="colorSurfaceVariant">@color/report_surface_subtle</item>
+        <item name="colorOnSurfaceVariant">@color/report_on_surface_secondary</item>
+        <item name="colorOutline">@color/report_stroke</item>
+    </style>
+
+    <style name="ReportCard" parent="Widget.Material3.CardView.Outlined">
+        <item name="cardBackgroundColor">@color/report_surface</item>
+        <item name="strokeColor">@color/report_stroke</item>
+        <item name="strokeWidth">1dp</item>
+        <item name="cardCornerRadius">16dp</item>
+        <item name="cardElevation">0dp</item>
+    </style>
+
+    <style name="ReportSectionTitle" parent="TextAppearance.Material3.TitleMedium">
+        <item name="android:textColor">@color/report_on_surface</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+
+    <style name="ReportLabelMuted" parent="TextAppearance.Material3.LabelMedium">
+        <item name="android:textColor">@color/report_on_surface_muted</item>
+        <item name="android:textSize">12sp</item>
+    </style>
+
+    <style name="ReportBodyText" parent="TextAppearance.Material3.BodyMedium">
+        <item name="android:textColor">@color/report_on_surface_secondary</item>
+        <item name="android:textSize">14sp</item>
+        <item name="android:lineSpacingMultiplier">1.25</item>
+    </style>
+</resources>

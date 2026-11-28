@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" xmlns:app="http://schemas.android.com/apk/res-auto" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true" android:background="@color/ss_bg">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="20dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ss_account_title" android:textSize="24sp" android:textColor="@color/ss_text" android:textStyle="bold"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ss_account_desc" android:textSize="14sp" android:textColor="@color/ss_muted" android:layout_marginTop="8dp"/>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="16dp" android:padding="20dp" android:background="@drawable/safescan_card">
+            <ImageView android:layout_width="48dp" android:layout_height="48dp" android:layout_gravity="center_horizontal" android:src="@drawable/safescan_ic_account" android:importantForAccessibility="no"/>
+            <TextView android:id="@+id/account_identity" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ss_guest" android:textSize="18sp" android:textColor="@color/ss_text" android:textStyle="bold" android:layout_marginTop="12dp" android:gravity="center"/>
+            <TextView android:id="@+id/account_description" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ss_guest_desc" android:textSize="14sp" android:textColor="@color/ss_muted" android:layout_marginTop="8dp" android:gravity="center"/>
+            <androidx.appcompat.widget.AppCompatButton style="@style/Widget.SafeScan.Button.Primary" android:id="@+id/btn_login" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/ss_login"/>
+        </LinearLayout>
+        <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:layout_marginTop="16dp" android:padding="20dp" android:background="@drawable/safescan_card">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ss_sync_title" android:textSize="18sp" android:textColor="@color/ss_text" android:textStyle="bold"/>
+            <androidx.appcompat.widget.SwitchCompat android:id="@+id/sync_switch" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/ss_sync_off" android:textColor="@color/ss_text" android:checked="false" android:enabled="false" app:thumbTint="@color/ss_switch_thumb" app:trackTint="@color/ss_switch_track"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/ss_sync_desc" android:textSize="13sp" android:textColor="@color/ss_muted"/>
+            <androidx.appcompat.widget.AppCompatButton style="@style/Widget.SafeScan.Button.Secondary" android:id="@+id/btn_cloud_reports" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/ss_cloud_reports"/>
+            <androidx.appcompat.widget.AppCompatButton style="@style/Widget.SafeScan.Button.Danger" android:id="@+id/btn_delete_cloud" android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="12dp" android:text="@string/ss_delete_cloud"/>
+        </LinearLayout>
+        <ProgressBar android:id="@+id/account_progress" android:layout_width="32dp" android:layout_height="32dp" android:layout_gravity="center_horizontal" android:visibility="gone" android:layout_marginTop="12dp"/>
+    </LinearLayout>
+</ScrollView>

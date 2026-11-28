@@ -1,0 +1,12 @@
+<resources>
+    <string name="ss_camera_denied">Hãy cho phép sử dụng camera để quét mã QR hoặc chọn ảnh QR.</string>
+    <string name="ss_camera_error">Không thể mở hoặc đọc mã QR bằng camera. Hãy thử lại hoặc chọn ảnh.</string>
+    <string name="ss_camera_instruction">Đưa một mã QR vào khung hình.</string>
+    <string name="ss_camera_back">Quay lại</string>
+    <string name="ss_qr_missing">Không tìm thấy mã QR có nội dung. Hãy thử mã khác.</string>
+    <string name="ss_qr_multiple">Ảnh có nhiều mã QR khác nhau. Hãy chọn ảnh chỉ chứa một mã.</string>
+    <string name="ss_image_error">Không thể đọc ảnh này. Hãy chọn ảnh khác.</string>
+    <string name="ss_share_invalid">Nội dung chia sẻ không có đường dẫn web hợp lệ.</string>
+    <string name="ss_qr_not_web">Mã QR này không chứa đường dẫn web hợp lệ. Hãy thử mã khác.</string>
+    <string name="ss_processing">Đang xử lý…</string>
+</resources>

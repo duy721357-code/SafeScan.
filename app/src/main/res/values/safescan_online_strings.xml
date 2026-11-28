@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="ss_online_consent_title">Kiểm tra trực tuyến?</string>
+    <string name="ss_online_consent_body">Bạn có muốn kiểm tra thêm qua dịch vụ trực tuyến không? Đường dẫn đầy đủ (có thể chứa thông tin riêng tư) và tên miền có thể được gửi đến dịch vụ kiểm tra. Nếu bỏ qua, bạn vẫn xem được kết quả kiểm tra trên thiết bị.</string>
+    <string name="ss_online_skip">Bỏ qua</string>
+    <string name="ss_online_check">Kiểm tra trực tuyến</string>
+</resources>
